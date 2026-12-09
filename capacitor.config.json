@@ -1,0 +1,6 @@
+{
+  "appId": "com.shlyap.ostrov",
+  "appName": "Остров Ядра",
+  "webDir": "www",
+  "android": { "allowMixedContent": true }
+}
